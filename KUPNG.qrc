@@ -1,0 +1,38 @@
+<RCC>
+    <qresource prefix="/ku">
+        <file>ku/PNG/tx_transmit_buffer_encoded_bits.png</file>
+        <file>ku/PNG/chufa.png</file>
+        <file>ku/PNG/memcmp.png</file>
+        <file>ku/PNG/memcpy.png</file>
+        <file>ku/PNG/memset.png</file>
+        <file>ku/PNG/tx_transmit_buffer_encoded_bytes.png</file>
+        <file>ku/PNG/u8Xu8.png</file>
+        <file>ku/PNG/u32Xu32.png</file>
+        <file>ku/PNG/quyu.png</file>
+        <file>ku/PNG/lf_read_block.png</file>
+        <file>ku/PNG/chengfa1.png</file>
+        <file>ku/PNG/ff_add.png</file>
+        <file>ku/PNG/ff_int2float24.png</file>
+        <file>ku/PNG/ff_mul.png</file>
+        <file>ku/PNG/HITAG_CryptoInit.png</file>
+        <file>ku/PNG/tx_enable_PA.png</file>
+        <file>ku/PNG/tx_enable_PLL.png</file>
+        <file>ku/PNG/tx_enable_Xtal_oscillator.png</file>
+        <file>ku/PNG/memcpy1.png</file>
+        <file>ku/PNG/ff_div.png</file>
+        <file>ku/PNG/ff_long2float24.png</file>
+        <file>ku/PNG/ff_sub.png</file>
+        <file>ku/PNG/tx_transmit_buffer_encoded_bits1.png</file>
+        <file>ku/PNG/tx_transmit_buffer_encoded_bytes1.png</file>
+    </qresource>
+    <qresource prefix="/fun">
+        <file>ku/fun/Test.c</file>
+        <file>ku/fun/CalculateChRssi.c</file>
+        <file>ku/fun/ConvertRssi.c</file>
+        <file>ku/fun/GetRssiAll.c</file>
+        <file>ku/fun/hw_refresh_VBAT_VBATREG_registers.c</file>
+        <file>ku/fun/PrepareRssi.c</file>
+        <file>ku/fun/StopRssi.c</file>
+        <file>ku/PNG/quyu.png</file>
+    </qresource>
+</RCC>

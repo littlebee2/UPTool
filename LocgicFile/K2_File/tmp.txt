@@ -1,0 +1,6 @@
+
+{
+asm_begin
+asm_text
+asm_end
+}
